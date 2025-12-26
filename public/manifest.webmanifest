@@ -1,0 +1,15 @@
+{
+  "name": "MontajUI Pocket",
+  "short_name": "MontajUI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#dbe9e7",
+  "theme_color": "#0e1a1f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
